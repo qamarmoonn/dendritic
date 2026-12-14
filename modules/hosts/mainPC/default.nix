@@ -4,6 +4,8 @@
       core
       sway
       gaming
+
+      emacs
     ];
   };
 }
