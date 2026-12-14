@@ -3,6 +3,8 @@
     modules = with self.nixosModules; [
       core
       sway
+
+      emacs
     ];
   };
 }
