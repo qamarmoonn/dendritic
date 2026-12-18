@@ -6,6 +6,7 @@
       gaming
 
       emacs
+      ssh
     ];
   };
 }
